@@ -4,10 +4,16 @@
 
 ## 下载
 
-目前只有 Windows 64 位，版本 0.6.2：
+版本 0.6.2。
+
+Windows 64 位：
 
 - [安装程序](https://github.com/0x696c757a696f/jihechuang-releases/raw/master/app-0.6.2-windows-x64-setup.exe)：装好后在开始菜单里。
 - [免安装版](https://github.com/0x696c757a696f/jihechuang-releases/raw/master/app-0.6.2-windows-x64.exe)：下载后直接双击运行。
+
+安卓手机和平板（arm64）：
+
+- [安装包 APK](https://github.com/0x696c757a696f/jihechuang-releases/raw/master/app-0.6.2-android-arm64.apk)：下载后点开安装，系统会问是否允许安装，选允许。
 
 Windows 第一次运行可能提示“已保护你的电脑”，点“更多信息”，再点“仍要运行”。
 
